@@ -4104,7 +4104,7 @@ function getChosung(str) {
 const insuranceCompanies = [
     // --- 생명보험 (22개) ---
     { name: "삼성생명", fax: "0505-111-1111", address: "서울 서초구 서초대로74길 11 삼성생명", termsUrl: "#", formUrl: "#" },
-    { name: "한화생명", fax: "0505-222-2222", address: "서울 영등포구 63로 50 한화생명", termsUrl: "#", formUrl: "#" },
+    { name: "한화생명", fax: "0505-222-2222", address: "서울시 중구 세종대로 39, 서울상공회의소 6층 한화생명 사고보험금 우편청구 심사담당자 (04513)", termsUrl: "#", formUrl: "#" },
     { name: "교보생명", fax: "0505-333-3333", address: "서울 종로구 종로 1 교보생명", termsUrl: "#", formUrl: "#" },
     { name: "신한라이프", fax: "0505-444-4444", address: "서울 중구 삼일대로 358 신한라이프", termsUrl: "#", formUrl: "#" },
     { name: "NH농협생명", fax: "0505-555-5555", address: "서울 서대문구 통일로 87 NH농협생명", termsUrl: "#", formUrl: "#" },
@@ -4117,7 +4117,7 @@ const insuranceCompanies = [
     { name: "ABL생명", fax: "0505-000-0003", address: "서울 영등포구 의사당대로 147 ABL생명", termsUrl: "#", formUrl: "#" },
     { name: "라이나생명", fax: "0505-000-0004", address: "서울 종로구 삼봉로 48 라이나생명", termsUrl: "#", formUrl: "#" },
     { name: "AIA생명", fax: "0505-000-0005", address: "서울 중구 통일로 2 AIA생명", termsUrl: "#", formUrl: "#" },
-    { name: "메트라이프생명", fax: "0505-000-0006", address: "서울 강남구 테헤란로 316 메트라이프생명", termsUrl: "#", formUrl: "#" },
+    { name: "메트라이프생명", fax: "0505-000-0006", address: "서울특별시 종로구 종로11길 18, G1, G1 Seoul A동 12층 클레임서비스팀 (03164)", termsUrl: "#", formUrl: "#" },
     { name: "처브라이프생명", fax: "0505-000-0007", address: "서울 종로구 종로 33 처브라이프생명", termsUrl: "#", formUrl: "#" },
     { name: "푸본현대생명", fax: "0505-000-0008", address: "서울 영등포구 여의나루로 50 푸본현대생명", termsUrl: "#", formUrl: "#" },
     { name: "DGB생명", fax: "0505-000-0009", address: "대구 북구 옥산로 111 DGB생명", termsUrl: "#", formUrl: "#" },
@@ -4371,7 +4371,7 @@ const insurersData = [
     "name": "한화생명",
     "aliases": "HanwhaLife,한생,gksghktodaud,ㅎㅎㅅㅁ",
     "claim_fax": "콜센터 개별접수",
-    "mail_address": "서울 마포구 마포대로 155, LG마포빌딩 3층 한화생명 사고보험금 우편청구 심사 담당자 (04143)",
+    "mail_address": "서울시 중구 세종대로 39, 서울상공회의소 6층 한화생명 사고보험금 우편청구 심사담당자 (04513)",
     "terms_url": "https://www.hanwhalife.com/main/disclosure/goods/disclosurenotice/DF_GDDN000_P10000.do?MENU_ID1=DF_GDGL000",
     "claim_url": "https://www.hanwhalife.com/static/main/myPage/insurance/accident/document/MY_INAPADC_T10000.jsp",
     "login_url": "https://hmp.hanwhalife.com/online/solutions/websquare/websquare.html?w2xPath=/online/ui/uv/gmn/uvgmn010mvw.xml",
@@ -4393,7 +4393,7 @@ const insurersData = [
     "name": "메트라이프",
     "aliases": "metlife,멧라이프,apxmfkdlvm,ㅁㅌㄹㅇㅍ",
     "claim_fax": "콜센터 개별접수",
-    "mail_address": "서울 강남구 테헤란로 316, 메트라이프타워 클레임서비스팀 (06211)",
+    "mail_address": "서울특별시 종로구 종로11길 18, G1, G1 Seoul A동 12층 클레임서비스팀 (03164)",
     "terms_url": "https://brand.metlife.co.kr/pn/paReal/insuProductDisclMain.do",
     "claim_url": "https://cyber.metlife.co.kr/claim/requiredDocumentNotice",
     "login_url": "https://metplus.metlife.co.kr/",
@@ -4504,7 +4504,7 @@ const insurersData = [
     "aliases": "에이아이에이,dpdldkdl,ㅇㅇㅇㅇㅇㅇㅅㅁ",
     "claim_fax": "02-2021-4540",
     "mail_address": "서울 중구 통일로 2길 16 (순화동 216) AIA타워 25층 AIA생명 보험금팀 (04511)",
-    "terms_url": "https://mypage.aia.co.kr/AIAHomepage/disclosure/our-products/selling/individual.do",
+    "terms_url": "https://www.aia.co.kr/ko/disclosure/our-products/disclosing-process.html",
     "claim_url": "https://www.aia.co.kr/ko/customer-support/customer-guide/forms/claims.html",
     "login_url": "https://imap.aia.co.kr/",
     "logo_url": "https://oomhivvzfyckwfubxveb.supabase.co/storage/v1/object/public/insurers_logo/life/aia-life.png",
@@ -4903,6 +4903,38 @@ if (typeof originalNavigateTo === 'function') {
                 <div>
                     <strong style="color: #3b82f6; display: block; margin-bottom: 4px; font-size: 14px;">[신규]</strong>
                     <strong style="color: #111; font-size: 15px;">서울특별시 영등포구 양산로 91, 리드원지식산업센터 210호 파란손해사정 KDB생명 콜센터 우편청구 담당자</strong>
+                </div>
+                `,
+                2
+            );
+            
+            showNoticePopup(
+                'hanwhalife_address_update',
+                '[한화생명] 우편접수처 변경 안내',
+                `
+                <div style="margin-bottom: 12px;">
+                    <strong style="color: #3b82f6; display: block; margin-bottom: 4px; font-size: 14px;">[기존]</strong>
+                    <span style="color: #888; text-decoration: line-through; font-size: 14px;">서울 마포구 마포대로 155, LG마포빌딩 3층 한화생명 사고보험금 우편청구 심사 담당자 (04143)</span>
+                </div>
+                <div>
+                    <strong style="color: #3b82f6; display: block; margin-bottom: 4px; font-size: 14px;">[신규]</strong>
+                    <strong style="color: #111; font-size: 15px;">서울시 중구 세종대로 39, 서울상공회의소 6층 한화생명 사고보험금 우편청구 심사담당자 (04513)</strong>
+                </div>
+                `,
+                2
+            );
+
+            showNoticePopup(
+                'metlife_address_update',
+                '[메트라이프생명] 우편접수처 변경 안내',
+                `
+                <div style="margin-bottom: 12px;">
+                    <strong style="color: #3b82f6; display: block; margin-bottom: 4px; font-size: 14px;">[기존]</strong>
+                    <span style="color: #888; text-decoration: line-through; font-size: 14px;">서울 강남구 테헤란로 316, 메트라이프타워 클레임서비스팀 (06211)</span>
+                </div>
+                <div>
+                    <strong style="color: #3b82f6; display: block; margin-bottom: 4px; font-size: 14px;">[신규]</strong>
+                    <strong style="color: #111; font-size: 15px;">서울특별시 종로구 종로11길 18, G1, G1 Seoul A동 12층 클레임서비스팀 (03164)</strong>
                 </div>
                 `,
                 2
