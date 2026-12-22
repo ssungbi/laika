@@ -14,3 +14,6 @@ Thumbs.db
 
 # Archive folder (Uncomment the line below if you DO NOT want to upload the archive folder to GitHub)
 archive/
+
+# Chrome profile data (never upload)
+.chrome-profile/
